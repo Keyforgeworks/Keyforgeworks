@@ -7,4 +7,4 @@ Also a longtime Bethesda game modder (Fallout, Skyrim, Doom) with work featured 
 **What's here:**
 - 🔧 PowerShell automation for Azure/O365 environments
 - 🛡️ Compliance and data handling utilities
-- 🎮 Game modding projects (NVSE, engine-level work)
+- 🎮 Game modding projects (C++, engine-level work)
