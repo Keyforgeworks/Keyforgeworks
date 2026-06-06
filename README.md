@@ -1,6 +1,6 @@
 ### Hi 👋
 
-Senior IT Infrastructure Manager specializing in federal healthcare compliance (FISMA, FedRAMP, NIST RMF, HIPAA). I build automation tools to solve real problems — user lifecycle management, PHI/PII workflows, vulnerability remediation.
+Senior IT Infrastructure Manager specializing in federal healthcare compliance (FISMA, FedRAMP, NIST RMF, HIPAA). I build automation tools to solve real problems user lifecycle management, PHI/PII workflows, vulnerability remediation.
 
 Also a longtime Bethesda game modder with work featured in PC Gamer.
 
